@@ -34,7 +34,9 @@
     "vscode": "^1.60.0"
   },
   "activationEvents": [
-    "onLanguage:erlang"
+    "onLanguage:erlang",
+    "onDebugResolve:erlang",
+    "onDebugAdapterProtocol:erlang"
   ],
   "contributes": {
     "configuration": {
